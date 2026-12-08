@@ -6,5 +6,5 @@
 	url = https://github.com/maxsteeel/nomount/
 [submodule "KernelSU-Next"]
 	path = KernelSU-Next
-	url = https://github.com/ssch71/KernelSU-Next
-	branch = dev-susfs-4.19-v341
+	url = https://github.com/HN0217/KernelSU-Next
+	branch = c1q
